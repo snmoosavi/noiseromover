@@ -1,0 +1,76 @@
+# Privacy Policy — Noise Remover
+
+**Effective date:** 2025-12-09
+
+Noise Remover (“the App”) is an offline audio noise-reduction application. We respect your privacy and are committed to transparency about what data is (and is not) collected.
+
+## Summary (Plain Language)
+- Your audio is processed **locally on your device**.
+- The App **does not upload** your audio to any server.
+- The App **does not** use ads, trackers, or analytics SDKs.
+- The App may store **basic local settings** and **local logs** to help troubleshooting.
+
+## Data We Do Not Collect
+The App does **not**:
+- Upload or transmit your audio files
+- Collect personal identifiers (name, email, phone, etc.)
+- Track you across apps/websites
+- Use advertising IDs, fingerprinting, or third-party trackers
+- Require accounts, sign-in, or cloud sync
+
+## Data Stored Locally (On Your Device)
+To operate correctly, the App may store the following **only on your device**:
+
+### 1) App Settings (Local)
+Examples:
+- Theme (dark/light)
+- Processing mode (Speech/Music)
+- Export format and last output folder
+- Advanced processing parameters
+
+These are stored locally using standard application settings storage.
+
+### 2) Temporary Working Files (Local)
+During processing, the App may create temporary files (e.g., decoded WAV, preview output) in your device’s temporary/app data directories.  
+These are used only to complete your requested operation and are removed automatically when possible. In rare cases (e.g., crash/power loss), temporary files may remain.
+
+### 3) Diagnostic Logs (Local)
+The App may write a local log file to help diagnose unexpected errors. Logs may include:
+- Error messages and stack traces
+- App version and basic environment info (e.g., OS type)
+- File paths you selected (path only — **not** audio contents)
+
+**Logs never include your audio content.**
+
+## Permissions
+The App may access:
+- **Files and folders**: to open audio files and save exported results, only when you choose those locations.
+
+The App does not request access to camera, location, contacts, or advertising permissions.
+
+## Third-Party Components
+The App may use third-party tools/libraries that run **locally**, such as:
+- **ffmpeg** (for local decoding/encoding)
+
+These components operate on your device. The App does not send your data to their servers.
+
+## Data Sharing
+We do not sell, rent, or share personal data because the App does not collect personal data.  
+If you contact support and choose to share logs/screenshots, you control what you send.
+
+## Children’s Privacy
+The App does not knowingly collect personal information from anyone, including children.
+
+## Security
+We reduce privacy risk by:
+- Keeping processing offline
+- Not transmitting your files
+- Limiting stored information to local settings and optional diagnostic logs
+
+## Changes to This Policy
+We may update this Privacy Policy from time to time. The latest version will be available at the same URL where you publish it (e.g., GitHub). Continued use of the App after an update means you accept the revised policy.
+
+## Contact
+If you have questions about this Privacy Policy, contact:
+- **Publisher:** Aria Vision  
+- **Support:** (add your email or GitHub issues link here)
